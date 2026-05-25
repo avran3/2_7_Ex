@@ -1,24 +1,17 @@
 """
 author: Ran Avital
 date: 20/05/2026
-description: Utility functions
-based on Ex. 2.7 template
+description: Shared utility functions used by server_functions.
 """
 
-EXIT_RESPONSE = b'bye'
+EXIT_RESPONSE = 'bye'
+
 
 def exit_cmd():
-    """
-    handles exit
-    """
-
-    # (3)
+    """Return the standard EXIT response string."""
     return EXIT_RESPONSE
 
 
-
-
-
 if __name__ == '__main__':
-    print( exit_cmd() != EXIT_RESPONSE)
-    assert exit_cmd() != EXIT_RESPONSE
+    assert exit_cmd() == EXIT_RESPONSE
+    print("functions.py self-test passed")
