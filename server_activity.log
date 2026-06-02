@@ -36,3 +36,77 @@
 2026-05-25 20:22:52 - INFO - SERVER STATUS: Online and operating normally.
 2026-05-25 20:23:00 - INFO - SERVER STATUS: Closing  normally.
 2026-05-25 20:24:20 - INFO - SERVER STATUS: Closing  normally.
+2026-05-25 21:51:43 - INFO - SERVER STATUS: Online and operating normally.
+2026-05-25 21:51:49 - INFO - New connection from ('127.0.0.1', 58496)
+2026-05-25 21:51:56 - INFO - Command received: EXIT
+2026-05-25 21:51:56 - INFO - Connection closed.
+2026-06-02 15:25:14 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 15:25:20 - INFO - New connection from ('127.0.0.1', 49273)
+2026-06-02 15:25:28 - INFO - Command received: DELETE C:\Temp\bbb.txt
+2026-06-02 15:28:22 - INFO - Command received: DIR C:\Temp
+2026-06-02 15:42:08 - INFO - Connection closed.
+2026-06-02 15:42:30 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 15:42:39 - INFO - New connection from ('127.0.0.1', 49404)
+2026-06-02 15:42:52 - INFO - Command received: DIR C:\Temp
+2026-06-02 15:42:57 - INFO - Command received: DIR C:\Tem
+2026-06-02 15:43:11 - INFO - Command received: DELETE C:\Temp\bbb.txt
+2026-06-02 15:43:21 - INFO - Command received: DIR C:\Temp
+2026-06-02 16:01:23 - INFO - Command received: EXIT
+2026-06-02 16:01:23 - INFO - Connection closed.
+2026-06-02 16:11:15 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 16:11:19 - INFO - New connection from ('127.0.0.1', 49613)
+2026-06-02 16:11:25 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:11:50 - INFO - Command received: DIR C:\Temp
+2026-06-02 16:11:59 - INFO - Command received: DELETE C:\Temp\bbb.txt
+2026-06-02 16:12:01 - INFO - Command received: DELETE C:\Temp\bbb.txt
+2026-06-02 16:12:11 - INFO - Command received: DIR C:\Temp
+2026-06-02 16:12:15 - INFO - Command received: Exit
+2026-06-02 16:12:15 - INFO - Connection closed.
+2026-06-02 16:14:45 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 16:14:51 - INFO - New connection from ('127.0.0.1', 49643)
+2026-06-02 16:15:31 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:16:21 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:16:29 - INFO - Connection closed.
+2026-06-02 16:16:46 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 16:16:52 - INFO - New connection from ('127.0.0.1', 49660)
+2026-06-02 16:19:09 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:21:56 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:22:37 - INFO - Connection closed.
+2026-06-02 16:23:04 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 16:23:09 - INFO - New connection from ('127.0.0.1', 49716)
+2026-06-02 16:23:21 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:24:00 - INFO - Command received: COPY C:\Temp\bbb.txt C:\Temp\bbb1.txt
+2026-06-02 16:24:17 - INFO - Command received: DIR C:\Temp
+2026-06-02 16:38:20 - INFO - Connection closed.
+2026-06-02 16:41:29 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 16:41:34 - INFO - New connection from ('127.0.0.1', 49957)
+2026-06-02 16:41:49 - INFO - Command received: EXECUTE C:\Windows\System32\notepad.exe
+2026-06-02 16:42:07 - INFO - Connection closed.
+2026-06-02 17:40:10 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 17:40:16 - INFO - New connection from ('127.0.0.1', 49661)
+2026-06-02 17:46:56 - INFO - Connection closed.
+2026-06-02 17:47:01 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 17:47:16 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 17:47:20 - INFO - New connection from ('127.0.0.1', 49738)
+2026-06-02 17:47:28 - INFO - Command received: TAKE_SCREENSHOT
+2026-06-02 17:47:37 - INFO - Connection closed.
+2026-06-02 17:50:16 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 17:50:22 - INFO - New connection from ('127.0.0.1', 49807)
+2026-06-02 17:50:38 - INFO - Command received: TAKE_SCREENSHOT
+2026-06-02 17:50:58 - INFO - Connection closed.
+2026-06-02 17:55:44 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 17:55:52 - INFO - New connection from ('127.0.0.1', 49907)
+2026-06-02 17:55:57 - INFO - Command received: TAKE_SCREENSHOT
+2026-06-02 18:09:08 - INFO - Connection closed.
+2026-06-02 18:09:38 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 18:09:46 - INFO - New connection from ('127.0.0.1', 50050)
+2026-06-02 18:09:52 - INFO - Command received: SEND_PHOTO
+2026-06-02 18:09:52 - INFO - Connection closed.
+2026-06-02 18:11:52 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 18:11:58 - INFO - New connection from ('127.0.0.1', 50070)
+2026-06-02 18:13:25 - INFO - Command received: SEND_PHOTO
+2026-06-02 18:15:28 - INFO - Connection closed.
+2026-06-02 18:27:00 - INFO - SERVER STATUS: Online and operating normally.
+2026-06-02 18:27:12 - INFO - New connection from ('127.0.0.1', 50287)
+2026-06-02 18:27:18 - INFO - Command received: SEND_PHOTO
+2026-06-02 18:28:53 - INFO - Connection closed.
